@@ -1,15 +1,15 @@
 :root{
-    --primary-color: #610179;
+    --primary-color: #01796F;
     --secondary-color: #C0DFD3;
     --text-color: #333;
-    --grand-total-color: red;
-    --border-color: #cccccc74;
+    --grand-total-color:red;
+    --border-color: #ccc;
     --panel-background: white;
 }
-html,body{
+html, body{
     margin: 0;
     height: 100%;
-    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     font-size: 12pt;
     background: var(--secondary-color);
     color: var(--text-color);
@@ -37,7 +37,7 @@ section .panel{
 section .panel h1{
     text-align: center;
     color: var(--primary-color);
-    border-bottom: 3px solid var(--primary-color);
+    border-bottom: 3px solid  var(--primary-color);
     padding-bottom: 10px;
 }
 section .panel button{
